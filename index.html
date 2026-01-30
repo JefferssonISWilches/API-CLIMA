@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Galaxy</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="galaxy-header">
+    <h1>WEATHER GALAXY</h1>
+    <p>Consulta el clima actual de cualquier ciudad del mundo</p>
+  </header>
+
+  <main class="container">
+    <div class="row justify-content-center">
+
+      <div class="col-md-8 col-lg-6">
+
+        <!-- Buscador -->
+        <div class="search-box mb-4">
+          <input
+            id="cityInput"
+            class="form-control form-control-lg"
+            placeholder="Escribe una ciudad"
+          >
+          <button class="btn btn-neon" onclick="searchWeather()">
+            Buscar
+          </button>
+        </div>
+
+        <!-- Resultado -->
+        <div id="mainResult"></div>
+
+        <!-- Favoritos -->
+        <h4 class="favorites-title">Favoritos</h4>
+        <div id="favorites"></div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
